@@ -1,3 +1,13 @@
 {
-  "version": 1.002
+  "version": 1.002,
+  "slot":{
+    "name": "The Supers",
+    "choice": [0]
+  },
+  "popup":{
+    "font":"font2",
+    "text":[
+      "Hello Crescent!"
+    ]
+  }
 }
