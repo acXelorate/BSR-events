@@ -2,7 +2,8 @@
   "version": 1.002,
   "slot":{
     "name": "Supers",
-    "choice": [0]
+    "choice": [0],
+    "id":0
   },
   "popup":{
     "font":"font2",
