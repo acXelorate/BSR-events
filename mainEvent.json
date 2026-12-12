@@ -3,7 +3,8 @@
   "slot":{
     "name": "Supers",
     "choice": [0],
-    "id":1
+    "id":1,
+    "banner": ["red",[5,6]]
   },
   "popup":{
     "font":"font2",
