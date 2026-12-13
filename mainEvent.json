@@ -2,7 +2,7 @@
   "version": 1.003,
   "slot":{
     "name": "Supers",
-    "choice": [0],
+    "choice": [21],
     "id":1,
     "banner": ["red",[5,6]]
   },
