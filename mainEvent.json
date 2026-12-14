@@ -11,5 +11,30 @@
     "text":[
       "Hello Crescent!"
     ]
-  }
+  },
+  "stages":[
+    {
+      "name": "VS Supers",
+      "levels": [
+        {
+          "name":"VS Magic T",
+          "enemies": [15,21],
+          "aieff1": 0.8,
+          "aieff2": 0.6,
+          "hp": 1000,
+          "xp": 1000,
+          "slot": [2,1]
+        },
+        {
+          "name":"VS Magic T II",
+          "enemies": [18,11,8,21],
+          "aieff1": 1,
+          "aieff2": 0.6,
+          "hp": 1000,
+          "xp": 1500,
+          "slot": [2,1],
+          "slot2": [2,2]
+        }
+      ]}]
+  
 }
