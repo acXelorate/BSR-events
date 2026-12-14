@@ -19,7 +19,7 @@
       "levels": [
         {
           "name":"VS Magic T",
-          "unlocked": True,
+          "unlocked": true,
           "enemies": [15,21],
           "aieff1": 0.8,
           "aieff2": 0.6,
