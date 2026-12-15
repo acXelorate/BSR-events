@@ -2,9 +2,9 @@
   "version": 1.003,
   "slot":{
     "name": "Supers",
-    "choice": [21],
+    "choice": [21,22],
     "id":1,
-    "banner": ["red",[21,6]]
+    "banner": ["red",[21,22]]
   },
   "popup":{
     "font":"font2",
