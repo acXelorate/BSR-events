@@ -35,8 +35,25 @@
           "aieff2": 0.6,
           "hp": 1000,
           "xp": 1500,
-          "slot": [2,1],
-          "slot2": [2,1]
+          "slot": [2,1]
+        },
+        {
+          "name":"VS The Tank",
+          "enemies": [13,8,9,22],
+          "aieff1": 0.7,
+          "aieff2": 0.8,
+          "hp": 1000,
+          "xp": 1000,
+          "slot": [2,1]
+        },
+        {
+          "name":"VS The Tank II",
+          "enemies": [18,16,17,22],
+          "aieff1": 1,
+          "aieff2": 0.8,
+          "hp": 1000,
+          "xp": 1500,
+          "slot": [2,1]
         }
       ]}]
   
