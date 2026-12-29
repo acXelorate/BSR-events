@@ -14,6 +14,7 @@
       "levels": [
         {
           "name": "Xp Stage",
+          "unlocked": true,
           "enemies": [2, 10, 3],
           "aieff1": 0.35,
           "aieff2": 0.3,
@@ -30,6 +31,7 @@
       "levels": [
         {
           "name": "Xp Stage",
+          "unlocked": true,
           "enemies": [3, 4, 5, 10, 11, 12],
           "aieff1": 0.7,
           "aieff2": 0.7,
