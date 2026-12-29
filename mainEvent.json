@@ -6,13 +6,40 @@
     "id":1,
     "banner": ["red",[21,24]]
   },
-  "popup":{
-    "font":"font2",
-    "text":[
-      "Hello Crescent!"
-    ]
-  },
+  
   "stages":[
+    {
+      "name": "XP Stage 1",
+      "id": 2,
+      "required": ["campaign",0,2],
+      "levels": [
+        {
+          "name":"Xp Stage"
+          "enemies":[2,10,3],
+          "aieff1":0.35,
+          "aieff2":0.3,
+          "hp":200,
+          "xp":1500,
+          "xp2":500,
+        }
+          ]
+    },
+    {
+      "name": "XP Stage 2",
+      "id": 3,
+      "required": ["campaign",0,9],
+      "levels": [
+        {
+          "name":"Xp Stage"
+          "enemies":[3,4,5,10,11,12],
+          "aieff1":0.7,
+          "aieff2":0.7,
+          "hp":200,
+          "xp":2500,
+          "xp2":1000,
+        }
+          ]
+    },
     {
       "name": "VS Supers",
       "id": 1,
@@ -58,6 +85,7 @@
           "slot": [2,1],
           "unlockLevel": ["levelEvent",1,4]
         }
-      ]}]
+      ]}
+  ]
   
 }
