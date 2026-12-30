@@ -10,7 +10,7 @@
     {
       "name": "XP Stage 1",
       "id": 2,
-      "required": ["campaign", 0, 2],
+      "required": ["campaign", 0, 3],
       "levels": [
         {
           "name": "Xp Stage",
@@ -27,7 +27,7 @@
     {
       "name": "XP Stage 2",
       "id": 3,
-      "required": ["campaign", 0, 9],
+      "required": ["campaign", 0, 10],
       "levels": [
         {
           "name": "Xp Stage",
