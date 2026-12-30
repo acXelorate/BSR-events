@@ -1,9 +1,5 @@
 {
-  "popup":{
-    "font":"font1",
-    "text":["Zmija 5*5=25"]
-  },
-  "version": 1.003,
+  "version": 1.1,
   "slot": {
     "name": "Supers",
     "choice": [21, 22, 24],
