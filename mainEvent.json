@@ -44,6 +44,7 @@
     {
       "name": "VS Supers",
       "id": 1,
+      "required": ["campaign",0,20]
       "levels": [
         {
           "name": "VS Magic T",
