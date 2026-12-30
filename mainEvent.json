@@ -1,4 +1,8 @@
 {
+  "popup":{
+    "font":"font1",
+    "text":["Cao Ugljesa"]
+  },
   "version": 1.003,
   "slot": {
     "name": "Supers",
